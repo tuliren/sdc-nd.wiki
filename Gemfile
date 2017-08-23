@@ -2,6 +2,6 @@ source "http://rubygems.org"
 
 ruby '2.3.0'
 
-gem 'redcarpet'
-gem "gitlab-grit", git: 'https://github.com/gitlabhq/grit'
-gem 'gollum', git: 'https://github.com/gollum/gollum.git'
+gem 'redcarpet', '~> 3.4'
+gem "gitlab-grit", '~> 2.8'
+gem 'gollum', '~> 4.1'
